@@ -9,7 +9,7 @@
 |Hugo Jungle Island|Hugo Classic #5|Monkey Hunt, Follow the Monkey, Secret of the Inca Pyramid, Hugocopter, Vine Climbing, Memory|
 |Hugo Jungle Island 2|Hugo Classic #6|Monkey Duel, Obstacle Course, Beetle Battle, Mahjong, Ostrich Race, Volcano Ascent|
 
-The Re-Release column is correct for German, Danish and Finnish releases. it's not correct for Swedish releases. Hugo 3 had a Windows re-release as well, but confusingly not under the Hugo Classic name. These re-releases shared the same menu screens as Hugo 6/Wild River.
+The Re-Release column is correct for German, Danish and Finnish releases. it's not correct for [[Swedish releases|Hugo Classic releases]]. Hugo 3 had a Windows re-release as well, but confusingly not under the Hugo Classic name. These re-releases shared the same menu screens as Hugo 6/Wild River.
 
 # Playstation ports
 
