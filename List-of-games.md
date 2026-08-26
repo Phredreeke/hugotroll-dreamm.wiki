@@ -6,7 +6,7 @@
 |Hugo 4|Hugo Classic #2|Balloon, Dolmen Cave, Motorcycle, Snowboard|
 |Hugo 5|Hugo Classic #3|Parachute, Climbing Wall, Pole Jumping, Sledding|
 |Hugo 6 Wild River|Hugo Classic #4|Minecart, Moor, Boulder Chase, Barrel Ride|
-|Hugo Jungle Island|Hugo Classic #5|Monkey Hunt, Follow the Monkey, Secret of the Inca Pyramid, Hugocopter, Vine Climbing, Memory|
+|Hugo Jungle Island|Hugo Classic #5|Monkey Hunt, Follow the Monkey, Secret of the Inca Pyramid, Hugocopter, Liana Climbing, Memory|
 |Hugo Jungle Island 2|Hugo Classic #6|Monkey Duel, Obstacle Course, Beetle Battle, Mahjong, Ostrich Race, Volcano Ascent|
 
 The Re-Release column is correct for German, Danish and Finnish releases. it's not correct for [[Swedish releases|Hugo Classic releases]]. Hugo 3 had a Windows re-release as well, but confusingly not under the Hugo Classic name. These re-releases shared the same menu screens as Hugo 6/Wild River.
@@ -28,3 +28,5 @@ These have upgraded visuals and sometimes gameplay over their original releases.
 |Hugo Gold (Swedish)|Airplane, Forest, Climbing Wall, Parachute, Snowboard, Ice Cavern, Moor, Labyrinth|
 |Hugo Platin|Balloon, Dolmen Cave, Motorcycle, Snowboard, Parachute, Climbing Wall, Pole Jumping, Sledding|
 |Hugo Gerburtstagparty "Birthday Party"|CD1: Minecart, Dolmen Cave, Draisine, Ice Cavern, Hugocopter, Climbing Wall, Labyrinth, Motorcycle, Skateboard, Barrel ride. CD2: The Magic Oak|
+|Hugo Rainforest|Liana climbing, Moor, Waterfall (from the Magic Oak), Memory (from the Magic Oak)|
+|Hugo Safari|Mountain, Airplane, Music Café (from the Magic Journey), Tomato Fight (from the Magic Journey), Animal Safari|
