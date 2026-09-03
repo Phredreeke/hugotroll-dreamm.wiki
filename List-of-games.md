@@ -24,9 +24,9 @@ These have upgraded visuals and sometimes gameplay over their original releases.
 
 |Compilation|Scenarios|
 | --- | --- |
-|Hugo Gold (German)|Labyrinth, Draisine, Forest, Mountain, Airplane, Ice Cavern, Log riding, Skateboard, Diving|
+|Hugo Gold (German, Finnish)|Labyrinth, Draisine, Forest, Mountain, Airplane, Ice Cavern, Log riding, Skateboard, Diving|
 |Hugo Gold (Swedish)|Airplane, Forest, Climbing Wall, Parachute, Snowboard, Ice Cavern, Moor, Labyrinth|
 |Hugo Platin|Balloon, Dolmen Cave, Motorcycle, Snowboard, Parachute, Climbing Wall, Pole Jumping, Sledding|
-|Hugo Gerburtstagparty "Birthday Party"|CD1: Minecart, Dolmen Cave, Draisine, Ice Cavern, Hugocopter, Climbing Wall, Labyrinth, Motorcycle, Skateboard, Barrel ride. CD2: The Magic Oak|
+|Hugo Gerburtstagparty<br> "Birthday Party"|CD1: Minecart, Dolmen Cave, Draisine, Ice Cavern, Hugocopter, Climbing Wall, Labyrinth, Motorcycle, Skateboard, Barrel ride. <br>CD2: The Magic Oak|
 |Hugo Rainforest|Liana climbing, Moor, Waterfall (from the Magic Oak), Memory (from the Magic Oak)|
 |Hugo Safari|Mountain, Airplane, Music Café (from the Magic Journey), Tomato Fight (from the Magic Journey), Animal Safari|
