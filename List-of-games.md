@@ -2,7 +2,7 @@
 | --- | --- | --- |
 |Hugo|-|Labyrinth|
 |Hugo 2|Hugo Classic #1|Draisine, Forest, Mountain, Airplane|
-|Hugo 3|-|Ice Cavern, Log riding, Skateboard, Diving|
+|Hugo 3|-|Ice Cavern, Lumberjack, Skateboard, Diving|
 |Hugo 4|Hugo Classic #2|Balloon, Dolmen Cave, Motorcycle, Snowboard|
 |Hugo 5|Hugo Classic #3|Parachute, Climbing Wall, Pole Jumping, Sledding|
 |Hugo 6 Wild River|Hugo Classic #4|Minecart, Moor, Boulder Chase, Barrel Ride|
@@ -15,7 +15,7 @@ The Re-Release column is correct for German, Danish and Finnish releases. it's n
 
 |Playstation Game|PC Version|Scenarios|
 | --- | --- | --- |
-|Hugo|Hugo XL|Draisine, Forest, Mountain, Airplane, Log riding, Skateboard, Diving|
+|Hugo|Hugo XL|Draisine, Forest, Mountain, Airplane, Lumberjack, Skateboard, Diving|
 |Hugo 2|-|Minecart, Climbing Wall, Ice Cavern, Moor, Sledding, Snowboard|
 
 These have upgraded visuals and sometimes gameplay over their original releases. Notably, in the arcade mode the player has to play through all scenarios to finish the game
@@ -24,7 +24,7 @@ These have upgraded visuals and sometimes gameplay over their original releases.
 
 |Compilation|Scenarios|
 | --- | --- |
-|Hugo Gold (German, Finnish)|Labyrinth, Draisine, Forest, Mountain, Airplane, Ice Cavern, Log riding, Skateboard, Diving|
+|Hugo Gold (German, Finnish)|Labyrinth, Draisine, Forest, Mountain, Airplane, Ice Cavern, Lumberjack, Skateboard, Diving|
 |Hugo Gold (Swedish)|Airplane, Forest, Climbing Wall, Parachute, Snowboard, Ice Cavern, Moor, Labyrinth|
 |Hugo Platin|Balloon, Dolmen Cave, Motorcycle, Snowboard, Parachute, Climbing Wall, Pole Jumping, Sledding|
 |Hugo Gerburtstagparty<br> "Birthday Party"|CD1: Minecart, Dolmen Cave, Draisine, Ice Cavern, Hugocopter, Climbing Wall, Labyrinth, Motorcycle, Skateboard, Barrel ride. <br>CD2: The Magic Oak|
